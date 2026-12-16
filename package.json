@@ -1,0 +1,8 @@
+{
+  "name": "mybrain-pages",
+  "private": true,
+  "scripts": {
+    "build:pages": "node scripts/generate-pages-index.mjs . .pages-dist",
+    "deploy:pages": "npm run build:pages && npx wrangler pages deploy .pages-dist --project-name=zodiacbrain"
+  }
+}
